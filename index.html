@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dwello</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-..."
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg pt-4">
+        <div class="container">
+          <a class="navbar-brand" href="#">
+            <img src="assets/images/logo.png" alt="logo" />
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#offcanvasNavbar"
+            aria-controls="offcanvasNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div
+            class="offcanvas offcanvas-start"
+            tabindex="-1"
+            id="offcanvasNavbar"
+            aria-labelledby="offcanvasNavbarLabel"
+          >
+            <div class="offcanvas-header">
+              <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+                <img src="assets/images/logo.png" alt="logo" />
+              </h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close"
+              ></button>
+            </div>
+
+            <div class="offcanvas-body">
+              <ul class="navbar-nav ms-auto me-auto align-items-center mb-lg-0">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#"
+                    >Home</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Service</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Agents</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Contact</a>
+                </li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <i class="fas fa-search me-3 d-none d-lg-block nav-icon"></i>
+                <i class="fas fa-user d-none d-lg-block nav-icon"></i>
+                <button id="mood" class="btn btn-primary moodbtn">
+                  <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="btn btn-primary ms-4" type="submit">
+                  Sign up
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+      <div class="banner">
+        <div class="container">
+          <div class="row d-flex align-items-center banner-section">
+            <div class="col-12 col-lg-6 ps-5 banner-content">
+              <h1 class="mb-3">Find Your <span>Dream Home</span></h1>
+              <p class="mb-5">
+                Explore our curated selection of exquisite properties
+                meticulously tailored to your unique dream home vision
+              </p>
+              <button class="btn btn-primary" type="submit">Sign up</button>
+            </div>
+            <div class="col-12 col-lg-6 second-banner-col"></div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <div class="form-section">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-8 offset-lg-2">
+              <form class="p-4">
+                <div class="row">
+                  <div class="col-lg-3 col-md-6 col-12 mb-4 mb-lg-0">
+                    <select
+                      class="form-select"
+                      aria-label="Default select example"
+                    >
+                      <option selected>
+                        Location <i class="fas fa-map-marker-alt"></i>
+                      </option>
+
+                      <option value="1">One</option>
+                      <option value="2">Two</option>
+                      <option value="3">Three</option>
+                    </select>
+                  </div>
+                  <div class="col-lg-3 col-md-6 col-12 mb-4 mb-lg-0">
+                    <select
+                      class="form-select"
+                      aria-label="Default select example"
+                    >
+                      <option selected>Type <i class="fas fa-home"></i></option>
+                      <option value="1">One</option>
+                      <option value="2">Two</option>
+                      <option value="3">Three</option>
+                    </select>
+                  </div>
+                  <div class="col-lg-3 col-md-6 col-12">
+                    <select
+                      class="form-select"
+                      aria-label="Default select example"
+                    >
+                      <option selected>
+                        Price Range <i class="fas fa-dollar-sign"></i>
+                      </option>
+                      <option value="1">One</option>
+                      <option value="2">Two</option>
+                      <option value="3">Three</option>
+                    </select>
+                  </div>
+                  <div class="col-lg-3 col-md-6 col-12 mt-4 mt-md-0">
+                    <button class="btn btn-primary w-100" type="submit">
+                      Sign up
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- help-section -->
+      <div class="help">
+        <div class="container">
+          <div
+            class="row flex-lg-row align-items-center justify-content-between mt-5 help-u"
+          >
+            <div class="col-12 col-lg-6 img-col">
+              <img src="assets/images/Mask group.png" alt="home" />
+            </div>
+            <div class="col-12 col-lg-6 help-content">
+              <h2>We Help You To Find Your Dream Home</h2>
+              <p>
+                From cozy cottages to luxurious estates, our dedicated team
+                guides you through every step of the journey, ensuring your
+                dream home becomes a reality
+              </p>
+
+              <div class="row mt-4">
+                <div class="col-4 help-bar d-flex">
+                  <h3>8K+</h3>
+                  <p class="desc">Houses Available</p>
+                </div>
+                <div class="col-4 help-bar">
+                  <h3>6K+</h3>
+                  <p class="desc">Houses Sold</p>
+                </div>
+                <div class="col-4 help-bar">
+                  <h3>2K+</h3>
+                  <p class="desc">Trusted Agents</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Choose-section -->
+      <div class="choose-us">
+        <div class="container">
+          <div
+            class="row text-center align-items-center justify-content-between mt-5 choose-first-row"
+          >
+            <h2>Why Choose Us</h2>
+            <p>
+              Elevating Your Home Buying Experience with Expertise, Integrity,
+              and Unmatched Personalized Service
+            </p>
+          </div>
+          <div class="row mt-4 g-4">
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="choose-card">
+                <div class="svg-icon">
+                  <img src="assets/images/map pin.svg" alt="vector" />
+                </div>
+                <h5 class="card-title">Expert Guidance</h5>
+                <p class="card-text">
+                  Benefit from our team's seasoned expertise for a smooth buying
+                  experience
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="choose-card">
+                <div class="svg-icon">
+                  <img src="assets/images/service.svg" alt="service" />
+                </div>
+                <h5 class="card-title">Personalized Service</h5>
+                <p class="card-text">
+                  Our services adapt to your unique needs, making your journey
+                  stress-free
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="choose-card">
+                <div class="svg-icon">
+                  <img src="assets/images/document.svg" alt="clip" />
+                </div>
+                <h5 class="card-title">Transparent Process</h5>
+                <p class="card-text">
+                  Stay informed with our clear and honest approach to buying
+                  your home
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="choose-card">
+                <div class="svg-icon">
+                  <img src="assets/images/Clip path group.svg" alt="hand" />
+                </div>
+                <h5 class="card-title">Exceptional Support</h5>
+                <p class="card-text">
+                  Providing peace of mind with our responsive and attentive
+                  customer service
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Popular-section -->
+      <div class="Popular">
+        <div class="container">
+          <div class="row text-center mt-5 Popular-first-row">
+            <h2>Our Popular Residences</h2>
+          </div>
+
+          <div class="row mt-4 g-4">
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="Popular-card">
+                <a
+                  href="assets/images/Group 11 (2).png"
+                  data-fancybox="gallery"
+                  data-caption="San Francisco, California"
+                >
+                  <img
+                    src="assets/images/Group 11 (2)tinified.png"
+                    alt="House 1"
+                    class="img-fluid w-100"
+                  />
+                </a>
+                <div class="card-content">
+                  <h5>
+                    <i class="fas fa-map-marker-alt"></i> San Francisco,
+                    California
+                  </h5>
+
+                  <div class="details">
+                    <span class="detail-item"
+                      ><i class="fas fa-bed"></i> 4 Rooms</span
+                    >
+                    <span class="detail-item"
+                      ><i class="fas fa-arrows-alt"></i> 3,500 sq ft</span
+                    >
+                  </div>
+
+                  <div class="card-footer">
+                    <a href="#" class="btn btn-primary">Sign up</a>
+                    <p class="price">$2,500,000</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="Popular-card">
+                <a
+                  href="assets/images/Group 11 (1).png"
+                  data-fancybox="gallery"
+                  data-caption="Beverly Hills, California"
+                >
+                  <img
+                    src="assets/images/Group 11 (1)tinified.png"
+                    alt="House 2"
+                    class="img-fluid w-100"
+                  />
+                </a>
+                <div class="card-content">
+                  <h5>
+                    <i class="fas fa-map-marker-alt"></i> Beverly Hills,
+                    California
+                  </h5>
+                  <div class="details">
+                    <span class="detail-item"
+                      ><i class="fas fa-bed"></i> 3 Rooms</span
+                    >
+                    <span class="detail-item"
+                      ><i class="fas fa-arrows-alt"></i> 1,500 sq ft</span
+                    >
+                  </div>
+                  <div class="card-footer">
+                    <a href="#" class="btn btn-primary">Sign up</a>
+                    <p class="price">$850,000</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="Popular-card">
+                <a
+                  href="assets/images/Group 111.png"
+                  data-fancybox="gallery"
+                  data-caption="Palo Alto, California"
+                >
+                  <img
+                    src="assets/images/Group 111tinified.png"
+                    alt="House 3"
+                    class="img-fluid w-100"
+                  />
+                </a>
+                <div class="card-content">
+                  <h5>
+                    <i class="fas fa-map-marker-alt"></i> Palo Alto, California
+                  </h5>
+                  <div class="details">
+                    <span class="detail-item"
+                      ><i class="fas fa-bed"></i>6 Rooms</span
+                    >
+                    <span class="detail-item"
+                      ><i class="fas fa-arrows-alt"></i> 4,000 sq ft</span
+                    >
+                  </div>
+                  <div class="card-footer">
+                    <a href="#" class="btn btn-primary">Sign up</a>
+                    <p class="price">$3,700,000</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- About us  -->
+      <div class="about-us">
+        <div class="container">
+          <div class="row text-center mt-5 aboutus-first-row">
+            <h2>What People Say About Dwello</h2>
+          </div>
+
+          <div class="row mt-4 g-4">
+            <!-- Swiper -->
+            <div class="swiper mySwiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <div class="about-card">
+                    <img
+                      src="assets/images/Mask group5.png"
+                      alt="pic1"
+                      class="img-fluid w-100"
+                    />
+                    <div class="rate-box">
+                      <img src="assets/images/Star 1.svg" /><span class="rate"
+                        >5.0</span
+                      >
+                    </div>
+                    <div class="card-content">
+                      <div class="d-flex align-item-center">
+                        <div class="avatar-container">
+                          <img
+                            src="assets/images/image (35) 1.png"
+                            alt="avatar"
+                          />
+                        </div>
+                        <div class="avater-details d-flex aligh-items-center">
+                          <span class="name">Sarah Nguyen</span>
+                          <span class="place">San Francisco</span>
+                        </div>
+                      </div>
+                      <div class="card-text">
+                        <p>
+                          Dwello truly cares about their clients. They listened
+                          to my needs and preferences and helped me find the
+                          perfect home in the Bay Area. Their professionalism
+                          and attention to detail are unmatched.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="about-card">
+                    <img
+                      src="assets/images/Mask group (3).png"
+                      alt="pic2"
+                      class="img-fluid w-100"
+                    />
+                    <div class="rate-box">
+                      <img src="assets/images/Star 1.svg" /><span class="rate"
+                        >4.5</span
+                      >
+                    </div>
+                    <div class="card-content">
+                      <div class="d-flex align-item-center">
+                        <div class="avatar-container">
+                          <img
+                            src="assets/images/image (39) 1.png"
+                            alt="avatar"
+                          />
+                        </div>
+
+                        <div class="avater-details d-flex aligh-items-center">
+                          <span class="name">Michael Rodriguez</span>
+                          <span class="place">San Diego</span>
+                        </div>
+                      </div>
+                      <div class="card-text">
+                        <p>
+                          I had a fantastic experience working with Dwello.
+                          Their expertise and personalized service exceeded my
+                          expectations. I found my dream home quickly and
+                          smoothly. Highly recommended!
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="about-card">
+                    <img
+                      src="assets/images/Mask group (1).png"
+                      alt="pic2"
+                      class="img-fluid w-100"
+                    />
+                    <div class="rate-box">
+                      <img src="assets/images/Star 1.svg" /><span class="rate"
+                        >5.0</span
+                      >
+                    </div>
+                    <div class="card-content">
+                      <div class="d-flex align-item-center">
+                        <div class="avatar-container">
+                          <img
+                            src="assets/images/image (31) 1.png"
+                            alt="avatar"
+                          />
+                        </div>
+
+                        <div class="avater-details d-flex aligh-items-center">
+                          <span class="name">Emily Johnson</span>
+                          <span class="place">Los Angeles</span>
+                        </div>
+                      </div>
+                      <div class="card-text">
+                        <p>
+                          Dwello made my dream of owning a home a reality! Their
+                          team provided exceptional support and guided me
+                          through every step of the process. I couldn't be
+                          happier with my new home!
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="about-card">
+                    <img
+                      src="assets/images/Mask group (3).png"
+                      alt="pic2"
+                      class="img-fluid w-100"
+                    />
+                    <div class="rate-box">
+                      <img src="assets/images/Star 1.svg" /><span class="rate"
+                        >4.5</span
+                      >
+                    </div>
+                    <div class="card-content">
+                      <div class="d-flex align-item-center">
+                        <div class="avatar-container">
+                          <img
+                            src="assets/images/image (39) 1.png"
+                            alt="avatar"
+                          />
+                        </div>
+
+                        <div class="avater-details d-flex aligh-items-center">
+                          <span class="name">Michael Rodriguez</span>
+                          <span class="place">San Diego</span>
+                        </div>
+                      </div>
+                      <div class="card-text">
+                        <p>
+                          I had a fantastic experience working with Dwello.
+                          Their expertise and personalized service exceeded my
+                          expectations. I found my dream home quickly and
+                          smoothly. Highly recommended!
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="about-card">
+                    <img
+                      src="assets/images/Mask group (1).png"
+                      alt="pic2"
+                      class="img-fluid w-100"
+                    />
+                    <div class="rate-box">
+                      <img src="assets/images/Star 1.svg" /><span class="rate"
+                        >5.0</span
+                      >
+                    </div>
+                    <div class="card-content">
+                      <div class="d-flex align-item-center">
+                        <div class="avatar-container">
+                          <img
+                            src="assets/images/image (31) 1.png"
+                            alt="avatar"
+                          />
+                        </div>
+
+                        <div class="avater-details d-flex aligh-items-center">
+                          <span class="name">Emily Johnson</span>
+                          <span class="place">Los Angeles</span>
+                        </div>
+                      </div>
+                      <div class="card-text">
+                        <p>
+                          Dwello made my dream of owning a home a reality! Their
+                          team provided exceptional support and guided me
+                          through every step of the process. I couldn't be
+                          happier with my new home!
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-button-next"></div>
+              <div class="swiper-button-prev"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- ask Q -->
+      <div class="ask">
+        <div class="container">
+          <div class="row text-center mt-5 ask-us">
+            <h2>Do You Have Any Questions?</h2>
+            <h2>Get Help From Us</h2>
+            <div class="second-row g-4 mb-5">
+              <span
+                ><img
+                  src="assets/images/icons8-verified-account-96 1.svg"
+                  alt="verifiedicon"
+                  class="verifiedicon me-2"
+                />Chat live with our support team</span
+              >
+              <span
+                ><img
+                  src="assets/images/icons8-verified-account-96 1.svg"
+                  alt="verifiedicon"
+                  class="verifiedicon me-2"
+                />Browse our FAQ</span
+              >
+            </div>
+          </div>
+
+          <div class="row justify-content-center">
+            <div class="col-lg-7 col-md-9 col-12">
+              <div class="input-group">
+                <span class="input-group-text" id="basic-addon1"
+                  ><img src="assets/images/email.svg" alt="email icon" />
+                </span>
+
+                <input
+                  type="email"
+                  class="form-control"
+                  placeholder="Enter your email address..."
+                  aria-label="Email Address"
+                  aria-describedby="basic-addon1"
+                />
+
+                <button class="btn btn-primary ms-4 submait-btn" type="button">
+                  Submit
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="footer">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-3 mb-4">
+              <img class="mb-4" src="assets/images/logo.png" alt="logo" />
+              <p>
+                Bringing you closer to your dream home, one click at a time.
+              </p>
+            </div>
+            <div class="col-md-2 col-6 mb-4">
+              <h5>About</h5>
+              <ul class="list-unstyled">
+                <li><a href="#">Our Story</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Our Team</a></li>
+                <li><a href="#">Resources</a></li>
+              </ul>
+            </div>
+            <div class="col-md-2 col-6 mb-4">
+              <h5>Support</h5>
+              <ul class="list-unstyled">
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">Terms of Service</a></li>
+              </ul>
+            </div>
+            <div class="col-md-2 col-6 mb-4">
+              <h5>Find Us</h5>
+              <ul class="list-unstyled">
+                <li><a href="#">Events</a></li>
+                <li><a href="#">Locations</a></li>
+                <li><a href="#">Newsletter</a></li>
+              </ul>
+            </div>
+            <div class="col-md-3 col-6 mb-4">
+              <h5>Our Social</h5>
+              <ul class="list-unstyled">
+                <li>
+                  <a href="#"
+                    ><img
+                      src="assets/images/instagram.svg"
+                      alt="Instagram"
+                    />Instagram</a
+                  >
+                </li>
+                <li>
+                  <a href="#"
+                    ><img
+                      src="assets/images/facebook.svg"
+                      alt="Facebook"
+                    />Facebook</a
+                  >
+                </li>
+                <li>
+                  <a href="#"
+                    ><img src="assets/images/twitterx.svg" alt="Twitter (x)" />
+                    Twitter (x)</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+    <script>
+      Fancybox.bind("[data-fancybox='gallery']", {});
+    </script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Initialize Swiper -->
+    <script>
+      var swiper = new Swiper(".mySwiper", {
+        slidesPerView: 3,
+        spaceBetween: 30,
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+        breakpoints: {
+          320: {
+            slidesPerView: 1,
+            spaceBetween: 15,
+          },
+          640: {
+            slidesPerView: 1,
+            spaceBetween: 20,
+          },
+          768: {
+            slidesPerView: 2,
+            spaceBetween: 40,
+          },
+          1024: {
+            slidesPerView: 3,
+            spaceBetween: 50,
+          },
+        },
+      });
+    </script>
+    <script>
+      let mood = document.getElementById("mood");
+
+      mood.addEventListener("click", function () {
+        if (localStorage.getItem("clrMode") != "1") {
+          document.body.classList.add("dark");
+          localStorage.setItem("clrMode", "1");
+
+          mood.innerHTML = `<i class="fa-solid fa-sun"></i>`;
+        } else {
+          document.body.classList.remove("dark");
+          localStorage.removeItem("clrMode");
+
+          mood.innerHTML = `<i class="fa-solid fa-moon"></i>`;
+        }
+      });
+
+      if (localStorage.getItem("clrMode")) {
+        document.body.classList.add("dark");
+
+        mood.innerHTML = '<i class="fa-solid fa-sun"></i>';
+      }
+    </script>
+  </body>
+</html>
